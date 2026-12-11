@@ -1,9 +1,9 @@
 // ==UserScript==
 // @name         优化汽水音乐分享页
 // @namespace    http://tampermonkey.net/
-// @version      4.2
-// @description  优化汽水音乐分享页，防止流氓操作，并且有下载音频功能，拦截弹窗，支持搜索引擎自动跳转（可以关闭）
-// @author       小狸 (modified)
+// @version      4.3
+// @description  优化汽水音乐分享页，防止流氓操作，并且有下载音频功能，拦截弹窗，支持搜索引擎自动跳转
+// @author       小狸
 // @match        https://music.douyin.com/qishui/share/*
 // @match        https://qishui.douyin.com/s/*
 // @match        https://cn.bing.com/search*
@@ -12,8 +12,10 @@
 // @match        https://www.google.com/search*
 // @match        https://www.so.com/s*
 // @match        https://www.sogou.com/web*
+// @icon         https://lf-luna.qishui.com/obj/music-luna-fe/ies/luna-share-h5-edenx/static/image/logo.91eb8aa3.png
 // @grant        none
 // @run-at       document-start
+// @license      MIT
 // ==/UserScript==
 
 //---------------------------------------------------------------------------------------------
